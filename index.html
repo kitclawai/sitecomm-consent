@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMS Opt-In Consent - SiteComm</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 3px solid #3498db;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: #7f8c8d;
+            font-size: 1.1em;
+            font-weight: 300;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ecf0f1;
+            font-size: 1.5em;
+        }
+
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .opt-in-mockup {
+            background-color: #f8f9fa;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 20px 0;
+        }
+
+        .form-field {
+            margin-bottom: 20px;
+        }
+
+        .form-field label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #495057;
+        }
+
+        .form-field input[type="tel"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-size: 1em;
+            max-width: 300px;
+        }
+
+        .checkbox-field {
+            display: flex;
+            align-items: flex-start;
+            margin-top: 15px;
+        }
+
+        .checkbox-field input[type="checkbox"] {
+            margin-right: 10px;
+            margin-top: 4px;
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        .checkbox-field label {
+            font-size: 0.95em;
+            color: #495057;
+            line-height: 1.5;
+        }
+
+        .legal-box {
+            background-color: #e8f4f8;
+            border-left: 4px solid #3498db;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .legal-box strong {
+            color: #2980b9;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+
+        .placeholder {
+            background-color: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+            color: #856404;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 1.5em;
+            }
+
+            h2 {
+                font-size: 1.3em;
+            }
+
+            .opt-in-mockup {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SiteComm</h1>
+            <p class="tagline">AI-Powered Site Coordination</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>About This Service</h2>
+                <p>
+                    SiteComm is an AI-powered coordination system for industrial facilities and job sites. 
+                    Workers text a dedicated toll-free number to send job updates, report issues, and ask questions about site operations. 
+                    The system responds with status information, job updates, and operational alerts to keep teams coordinated and informed.
+                </p>
+            </section>
+
+            <section>
+                <h2>How Workers Opt In to SMS Messages</h2>
+                <p>
+                    During site onboarding, workers are asked to provide their phone number to join the site coordination system. 
+                    By providing their phone number and checking the consent box, workers explicitly agree to receive SMS messages 
+                    from SiteComm.
+                </p>
+
+                <div class="opt-in-mockup">
+                    <h3>Example Onboarding Flow</h3>
+                    <div class="form-field">
+                        <label for="phone-mockup">Enter your phone number to join site coordination:</label>
+                        <input type="tel" id="phone-mockup" placeholder="(555) 123-4567" disabled>
+                    </div>
+                    <div class="checkbox-field">
+                        <input type="checkbox" id="consent-mockup" disabled>
+                        <label for="consent-mockup">
+                            I agree to receive operational SMS messages from SiteComm. 
+                            Message frequency varies. Message and data rates may apply. Reply STOP to unsubscribe or HELP for support.
+                        </label>
+                    </div>
+                    <p style="margin-top: 15px; font-size: 0.9em; color: #6c757d;">
+                        <em>Note: The consent checkbox is unchecked by default. Workers must actively check the box to opt in.</em>
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Required Disclosures</h2>
+                <div class="legal-box">
+                    <p><strong>Message Frequency:</strong> Message frequency varies based on site activity. Expect 5-20 messages per shift during active operations.</p>
+                    <p><strong>Rates:</strong> Message and data rates may apply.</p>
+                    <p><strong>Opt-Out:</strong> Reply STOP at any time to unsubscribe from all messages.</p>
+                    <p><strong>Help:</strong> Reply HELP for support information.</p>
+                    <p><strong>Contact:</strong> For questions, contact nate@n8ai.io.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Types of Messages You'll Receive</h2>
+                <p>Workers who opt in will receive the following types of SMS messages:</p>
+                <ul>
+                    <li><strong>Job status updates and summaries</strong> – Progress reports and completion notifications</li>
+                    <li><strong>Area restriction and hold notifications</strong> – Alerts about work area access changes</li>
+                    <li><strong>Safety alerts affecting your work area</strong> – Critical safety information</li>
+                    <li><strong>Responses to your questions</strong> – Answers about site operations and procedures</li>
+                    <li><strong>Shift coordination and schedule updates</strong> – Changes to schedules or assignments</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>How to Opt Out</h2>
+                <div class="highlight">
+                    <p><strong>To stop receiving messages, text STOP to the toll-free number at any time.</strong></p>
+                </div>
+                <p>
+                    After texting STOP, you will receive a confirmation message and will no longer receive any SMS messages 
+                    from SiteComm.
+                </p>
+                <p>
+                    You can opt back in at any time by texting START to the same toll-free number.
+                </p>
+                <p>
+                    For technical support or questions about the service, text HELP to receive assistance information.
+                </p>
+            </section>
+
+            <section>
+                <h2>Privacy & Data Use</h2>
+                <p>
+                    Your phone number is used exclusively for site coordination communications. We do not:
+                </p>
+                <ul>
+                    <li>Share your phone number with third parties</li>
+                    <li>Use your number for marketing purposes</li>
+                    <li>Sell or rent your contact information</li>
+                </ul>
+                <p>
+                    For complete details on how we handle your information, contact nate@n8ai.io.
+                </p>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p><strong>N8 AI</strong></p>
+            <p>Email: nate@n8ai.io</p>
+            <p style="margin-top: 15px;">
+                This page documents the consent process for SMS communications from SiteComm.
+            </p>
+            <p style="margin-top: 10px; font-size: 0.85em;">
+                Last updated: March 4, 2026
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
